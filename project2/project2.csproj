@@ -1,0 +1,10 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <!--<TargetFrameworks>net9.0</TargetFrameworks>-->
+        <TargetFramework>net9.0</TargetFramework>
+    </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Nerdbank.GitVersioning" Version="3.9.50" />
+  </ItemGroup>
+</Project>
